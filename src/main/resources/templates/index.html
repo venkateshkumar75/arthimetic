@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+	<style>
+	 body {
+            background-color: yellow; /* makes text readable on dark background */
+            font-family: Arial, sans-serif;
+        }
+
+        h2 {
+            color: navy; 
+        }
+
+        label {
+            color: black; 
+            font-weight: bold;
+        }
+
+        h3 {
+            color: red; 
+        }
+       </style>
+</head>
+<body>
+	 <h2>Arithmetic Operations</h2>
+
+    <form action="/add" method="post">
+        <label>num1:</label>
+        <input type="number" name="num1" value="10" required><br><br>
+        <label>num2:</label>
+        <input type="number" name="num2" value="2" required><br><br>
+        <button type="submit">ADD</button>
+    </form>
+
+    <form action="/sub" method="post">
+        <input type="hidden" name="num1" value="10">
+        <input type="hidden" name="num2" value="2">
+        <button type="submit">SUB</button>
+    </form>
+
+    <h3 th:text="${message}"></h3>
+</body>
+</html>
